@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --bg-color: #fbf6f0;
+  --brown-color: #9e3e1d;
+  --yelow-light: #f4d98a;
+  --orange: #dc753b;
+}
+button {
+  cursor: pointer;
+}
+body {
+  background-color: var(--bg-color);
+  height: 100vh;
+  /* overflow: hidden; */
+}
+/* NAVBAR STYLE START */
+nav .head {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+}
+
+.head button {
+  background: none;
+}
+/* NAVBAR STYLE END */
+
+/* NAV-LINKS STYLE START */
+
+.ul-container ul {
+  display: none;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 1.3rem 2rem;
+}
+
+.ul-container ul.show {
+  display: flex;
+}
+.ul-container li {
+  list-style: none;
+}
+.ul-container a {
+  display: flex;
+  gap: 0.8rem;
+  text-decoration: none;
+  font-size: 1.3rem;
+  color: black;
+  border-radius: 25px;
+  padding: 0.8rem 1rem;
+}
+
+.ul-container a:hover {
+  background-color: white;
+}
+/* NAV-LINKS STYLE END */
+
+/* NAV-LINKS BOTTOM START */
+
+.local-weather {
+  background-color: var(--yelow-light);
+  width: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  padding: 1rem;
+  margin-top: auto;
+}
+.local-weather span {
+  font-size: 2rem;
+}
+.local-weather img {
+  position: absolute;
+  top: -1.8rem;
+  right: 0;
+}
+.bottom {
+  display: none;
+  width: 90%;
+  margin: auto;
+  margin-top: 26rem;
+}
+.bottom.show {
+  display: block;
+}
+.last-bottom {
+  margin-top: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.last-bottom p {
+  letter-spacing: 2px;
+  width: 40ch;
+}
+/* NAV-LINKS BOTTOM END */
+
+/* MAIN SECTION STYLE START */
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+.header p {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+}
+.header h2 {
+  font-size: 3rem;
+}
+.header h2 span {
+  font-style: italic;
+  color: #9e3e1d;
+}
+.two-button {
+  display: flex;
+  gap: 1rem;
+}
+.two-button button {
+  width: 50%;
+  background: none;
+  padding: 0.5rem;
+  font-weight: bold;
+  border-radius: 25px;
+}
+.two-button .add-btn {
+  background-color: black;
+  color: white;
+}
+/* MAIN SECTION STYLE END */
+
+/* FIRST CARD STYLE START */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+.first-card {
+  position: relative;
+  width: 80%;
+  height: 460px;
+  margin: auto;
+  padding: 1.5rem;
+  background: linear-gradient(45deg, var(--brown-color) 50%, var(--orange) 90%);
+  color: white;
+  border-radius: 30px;
+  transform: rotate(2deg);
+  box-shadow: 4px 4px 20px var(--orange);
+  z-index: 1;
+}
+.first-card .top {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+.first-card .card-title {
+  margin: 2rem auto;
+  font-style: italic;
+  font-size: 1.5rem;
+}
+.first-card .card-title h2 {
+  font-size: 3rem;
+}
+.first-card .card-description {
+  font-size: 1.1rem;
+}
+.first-card .bottom-card {
+  margin-top: 4rem;
+}
+/* FIRST CARD STYLE END */
+
+/* SECOND CARD STYLE START */
+.second-card {
+  width: 80%;
+  height: 460px;
+  margin: auto;
+  margin-bottom: 2rem;
+  transform: rotate(-2deg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 30px;
+}
+
+.second-card .first-top {
+  display: flex;
+  justify-content: space-between;
+}
+.second-card .second-top {
+  display: flex;
+  justify-content: space-between;
+}
+.second-card .checkinout {
+  display: flex;
+  justify-content: space-between;
+}
+.checkinout .check-in,
+.check-out {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 0.5rem;
+  margin: 2rem 0;
+}
+.checkinout h2 {
+  font-size: 2.3rem;
+}
+.checkinout h3 {
+  font-size: 0.8rem;
+}
+.checkinout p {
+  font-size: 0.7rem;
+}
+.second-card .booking-desc p {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.second-card .booking-desc {
+  padding: 1rem 0;
+  border-bottom: solid 1px black;
+}
+.second-card .total p {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+.second-card .total .price-total {
+  font-size: 2rem;
+}
+.second-card .total {
+  margin-top: 1.5rem;
+}
+/* SECOND CARD STYLE END */
