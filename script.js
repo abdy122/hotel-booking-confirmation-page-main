@@ -15,3 +15,23 @@ menuBtn.addEventListener("click", () => {
     document.body.style.overflow = "auto";
   }
 });
+
+// TWO CARD MAIN INTERACTIVITY
+const firstCard = document.querySelector(".first-card");
+const secondCard = document.querySelector(".second-card");
+const hoverButton = document.querySelector(".button-hover");
+
+function buttonHover() {
+  hoverButton.addEventListener("mouseenter", () => {
+    firstCard.style.transform = "rotate(0deg)";
+    secondCard.style.transform = "rotate(0deg)";
+    console.log("cursor masuk dalam elemen");
+  });
+
+  hoverButton.addEventListener("mouseleave", () => {
+    firstCard.style.transform = "rotate(5deg)";
+    secondCard.style.transform = "rotate(-3deg)";
+    console.log("cursor keluar dalam elemen");
+  });
+}
+buttonHover();
