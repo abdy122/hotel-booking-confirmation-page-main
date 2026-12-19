@@ -8,7 +8,7 @@ A responsive hotel booking confirmation interface built with HTML, CSS, and Java
 
 ## Live Demo
 
-[View Live Demo](#)
+[[View Live Demo](#)](https://hotel-booking-confirmation-page-mai-kappa.vercel.app/)
 
 ## Built With
 
